@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 // -----------------------------------------------------------------------------
 // The real transport (node:http) against local servers: the deadline, the
 // size cap, no redirect followed, the request written only after
@@ -38,6 +39,8 @@ const target = (port, method = 'GET', path = '/node') => ({
 });
 const opts = { timeout: 2000, maxBytes: 1024 };
 
+const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
+
 test('a GET: JSON asked, the module named, the body returned', async (t) => {
   const { port, requests } = await server(t, (req, res) => {
     res.writeHead(200, { 'content-type': 'application/json' });
@@ -47,9 +50,9 @@ test('a GET: JSON asked, the module named, the body returned', async (t) => {
   assert.equal(res.status, 200);
   assert.equal(res.body.toString(), '{"state":"leader"}');
   assert.equal(requests[0].headers.accept, 'application/json');
-  assert.match(
+  assert.equal(
     requests[0].headers['user-agent'],
-    /^gladys-otbr\/0\.1\.0 \(\+https:\/\/github\.com\/LM1LC3N7\/gladys-otbr\)$/,
+    `gladys-otbr/${pkg.version} (+https://github.com/LM1LC3N7/gladys-otbr)`,
   );
   assert.equal(requests[0].headers.connection, 'close', 'one request per connection');
 });

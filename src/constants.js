@@ -1,8 +1,13 @@
+import { readFileSync } from 'node:fs';
+
 // -----------------------------------------------------------------------------
 // Fixed values of the integration: limits, delays, feature keys.
 // -----------------------------------------------------------------------------
 
-export const VERSION = '0.1.0';
+/** The version of the package (the release bumps it): the User-Agent follows. */
+export const VERSION = JSON.parse(
+  readFileSync(new URL('../package.json', import.meta.url), 'utf8'),
+).version;
 export const USER_AGENT = `gladys-otbr/${VERSION} (+https://github.com/LM1LC3N7/gladys-otbr)`;
 
 /** The REST API of ot-br-posix listens on 8081 (`--rest-listen-port`). */
