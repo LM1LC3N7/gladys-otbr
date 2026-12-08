@@ -56,5 +56,4 @@ The tests were also run against the `openthread/otbr` Docker image (built
 <https://github.com/openthread/openthread>, BSD-3-Clause, commit `e5629fa`),
 outside this repository: nothing of either is in it.
 
-No logo nor trademark of OpenThread or Thread is used: the cover image is
-drawn by `scripts/cover.mjs`.
+OPENTHREAD and related marks are trademarks of the Thread Group. This integration is unofficial and is not affiliated with, endorsed or sponsored by the Thread Group, Google or Google Nest. The OpenThread logo on the cover is the one of https://openthread.io/ (logotypes made available for use by https://openthread.io/resources); the rest of the cover is drawn by `scripts/cover.mjs`.

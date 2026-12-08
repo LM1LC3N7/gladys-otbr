@@ -30,7 +30,7 @@ cette intégration.
 > forum Gladys ce qui marche et ce qui ne marche pas, avec votre routeur de
 > bordure (module Home Assistant, Raspberry Pi, autre).
 
-Intégration non officielle, sans lien avec le projet OpenThread ni Google.
+OPENTHREAD et les marques associées sont des marques du Thread Group. Cette intégration est non officielle, sans lien avec le Thread Group, Google ni Google Nest, et non approuvée par eux.
 
 ## Avant de commencer
 

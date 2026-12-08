@@ -19,7 +19,7 @@ the border router; the Thread devices come into Gladys through Matter.
 ot-br-posix (`openapi.yaml`) and python-otbr-api (MIT), tested against a fake
 server and against ot-br-posix in Docker with a simulated Thread radio.
 
-Unofficial integration, not affiliated with the OpenThread project nor Google.
+OPENTHREAD and related marks are trademarks of the Thread Group. This integration is unofficial and is not affiliated with, endorsed or sponsored by the Thread Group, Google or Google Nest.
 
 - User documentation: [English](docs/en.md), [français](docs/fr.md).
 - Status, decisions and next steps: [TODO.md](TODO.md).

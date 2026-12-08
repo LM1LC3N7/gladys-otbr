@@ -28,8 +28,7 @@ integration.
 > works and what does not, with your border router (Home Assistant add-on,
 > Raspberry Pi, other).
 
-Unofficial integration, not affiliated with the OpenThread project nor
-Google.
+OPENTHREAD and related marks are trademarks of the Thread Group. This integration is unofficial and is not affiliated with, endorsed or sponsored by the Thread Group, Google or Google Nest.
 
 ## Before you start
 

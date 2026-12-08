@@ -38,6 +38,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official OpenThread lockup from the header of https://openthread.io/ (lockup.svg); https://openthread.io/resources (Brand Guidelines) makes the logotypes available and asks for the attribution "OPENTHREAD and related marks are trademarks of the Thread Group", used as is; Thread Group read in the same page and the site footer. The old "no logo" sentence of THIRD_PARTY_NOTICES.md is replaced.
+
 - **Version 0.1.0** set by hand in package.json, package-lock.json and the
   manifest (`docker_image` `ghcr.io/lm1lc3n7/gladys-otbr:0.1.0`); the Release
   workflow owns it afterwards.
