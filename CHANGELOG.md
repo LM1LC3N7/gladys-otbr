@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of OpenThread (with its trademark notice)
@@ -50,6 +52,7 @@ the notes of the version's GitHub Release.
   action no longer waits for the publication of the reading it cuts; an
   action ends within 45 s.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-otbr/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-otbr/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-otbr/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-otbr/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-otbr/releases/tag/v0.1.1
